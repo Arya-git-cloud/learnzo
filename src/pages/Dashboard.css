@@ -1,0 +1,95 @@
+.dashboard-page {
+  min-height: 100vh;
+  padding: 1.5rem;
+  background: linear-gradient(160deg, #e8f4f8 0%, #d4e8f0 50%, #b8d4e0 100%);
+}
+
+.dashboard-card {
+  max-width: 560px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 60, 90, 0.12);
+  padding: 2rem;
+}
+
+.dashboard-title {
+  font-size: 1.5rem;
+  color: #1a5f7a;
+  margin: 0 0 1rem 0;
+}
+
+.dashboard-greeting {
+  font-size: 1.1rem;
+  color: #2d5a6b;
+  margin: 0 0 1rem 0;
+}
+
+.dashboard-section {
+  margin-top: 1.5rem;
+}
+
+.dashboard-section h2 {
+  font-size: 1.1rem;
+  color: #1a5f7a;
+  margin: 0 0 0.5rem 0;
+}
+
+.dashboard-vark {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #2d5a6b;
+}
+
+.dashboard-cta {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.75rem 1.25rem;
+  background: #1a5f7a;
+  color: #fff;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.dashboard-cta:hover {
+  background: #2d7a99;
+}
+
+.dashboard-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.dashboard-list li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #e0eef4;
+  color: #2d5a6b;
+}
+
+.dashboard-error {
+  color: #c53030;
+  margin: 0 0 1rem 0;
+}
+
+.dashboard-engagement-score {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #1a5f7a;
+  margin: 0.5rem 0;
+}
+
+.engagement-chart-container {
+  margin: 1rem 0;
+  padding: 1rem;
+  background: #f9fbfc;
+  border-radius: 12px;
+}
+
+.engagement-chart-title {
+  font-size: 1rem;
+  color: #1a5f7a;
+  margin: 0 0 0.75rem 0;
+  text-align: center;
+}
